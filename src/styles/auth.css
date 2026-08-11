@@ -1,0 +1,57 @@
+.rb-auth-page {
+  max-width: 780px;
+  margin: 40px auto;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  padding: 0 12px;
+}
+
+.rb-auth-brand h1 {
+  color: #2d4a76;
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.rb-auth-brand p {
+  font-size: 15px;
+  color: #444;
+  max-width: 280px;
+}
+
+.rb-auth-box {
+  background-color: #fff;
+  border: 1px solid #b7c3d6;
+  border-radius: 2px;
+  padding: 16px;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rb-auth-box h2 {
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.rb-auth-box label {
+  font-weight: bold;
+  margin-top: 6px;
+}
+
+.rb-auth-box .rb-btn {
+  margin-top: 12px;
+}
+
+.rb-auth-switch {
+  margin-top: 10px;
+  text-align: center;
+  color: #666;
+}
+
+.rb-field-error {
+  color: #a8434a;
+  margin: 2px 0 4px 0;
+  font-weight: normal;
+}

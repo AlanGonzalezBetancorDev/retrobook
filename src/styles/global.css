@@ -1,0 +1,246 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  font-size: 12px;
+  color: #1a1a1a;
+  background-color: #e9e9e9;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: #3762a4;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Tahoma, Arial, sans-serif;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+}
+
+input,
+textarea,
+button {
+  font-family: inherit;
+  font-size: 12px;
+}
+
+input[type='text'],
+input[type='email'],
+input[type='password'],
+input[type='search'],
+textarea {
+  border: 1px solid #bdc7d8;
+  border-radius: 2px;
+  padding: 5px 6px;
+  background-color: #fff;
+  width: 100%;
+}
+
+input:focus,
+textarea:focus,
+button:focus,
+a:focus {
+  outline: 2px solid #4a6ea8;
+  outline-offset: 1px;
+}
+
+input[readonly] {
+  background-color: #f2f3f4;
+  color: #777;
+}
+
+.rb-btn {
+  font-size: 11px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border: 1px solid #29447e;
+  border-radius: 2px;
+  background-color: #f2f3f4;
+  color: #1a1a1a;
+  cursor: pointer;
+}
+
+.rb-btn:hover {
+  background-color: #e5e7ea;
+}
+
+.rb-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.rb-btn-primary {
+  background-color: #4a6ea8;
+  border-color: #29447e;
+  color: #fff;
+}
+
+.rb-btn-primary:hover {
+  background-color: #3d5f96;
+}
+
+.rb-btn-danger {
+  background-color: #a8434a;
+  border-color: #7e2929;
+  color: #fff;
+}
+
+.rb-card {
+  background-color: #fff;
+  border: 1px solid #cfd5db;
+  border-radius: 2px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.rb-avatar {
+  border: 1px solid #cfd5db;
+  border-radius: 2px;
+  object-fit: cover;
+  background-color: #f0f0f0;
+  flex-shrink: 0;
+}
+
+.rb-loading {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px;
+  color: #666;
+}
+
+.rb-loading-spinner {
+  width: 12px;
+  height: 12px;
+  border: 2px solid #cfd5db;
+  border-top-color: #4a6ea8;
+  border-radius: 50%;
+  animation: rb-spin 0.6s linear infinite;
+}
+
+@keyframes rb-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rb-empty-state {
+  padding: 12px;
+  text-align: center;
+  color: #666;
+}
+
+.rb-error-message {
+  padding: 8px 10px;
+  background-color: #fbe9e9;
+  border: 1px solid #d99a9a;
+  color: #7a2020;
+  border-radius: 2px;
+  margin-bottom: 10px;
+}
+
+.rb-dialog-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.rb-dialog {
+  background-color: #fff;
+  border: 1px solid #8a9bb5;
+  border-radius: 2px;
+  padding: 16px;
+  width: 280px;
+}
+
+.rb-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.rb-not-found {
+  max-width: 1050px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.rb-user-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 8px;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
+  font: inherit;
+}
+
+.rb-user-card:hover {
+  background-color: #f2f3f4;
+  text-decoration: none;
+}
+
+.rb-user-card-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+
+.rb-user-card-name {
+  font-weight: bold;
+}
+
+.rb-user-card-username {
+  color: #767676;
+}
+
+.rb-env-error {
+  max-width: 560px;
+  margin: 80px auto;
+  padding: 20px;
+  border: 1px solid #d99a9a;
+  background-color: #fbe9e9;
+  color: #7a2020;
+  border-radius: 2px;
+  line-height: 1.5;
+}
+
+.rb-env-error h1 {
+  font-size: 16px;
+  margin-top: 0;
+}
+
+.rb-env-error code {
+  background-color: #f5d6d6;
+  padding: 1px 4px;
+  border-radius: 2px;
+}

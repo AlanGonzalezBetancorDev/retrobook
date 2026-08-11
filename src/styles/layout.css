@@ -1,0 +1,174 @@
+.rb-navbar {
+  background-color: #2d4a76;
+  border-bottom: 1px solid #1c2f4d;
+}
+
+.rb-navbar-inner {
+  max-width: 1050px;
+  margin: 0 auto;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 8px;
+}
+
+.rb-logo {
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: -0.5px;
+}
+
+.rb-logo:hover {
+  text-decoration: none;
+}
+
+.rb-navbar-links {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rb-navbar-link {
+  color: #fff;
+  font-size: 11px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.rb-navbar-link:hover {
+  text-decoration: underline;
+}
+
+.rb-navbar-logout:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.rb-search {
+  position: relative;
+  flex: 1;
+  max-width: 300px;
+}
+
+.rb-search-input {
+  border: 1px solid #1c2f4d;
+  border-radius: 2px;
+  padding: 4px 6px;
+}
+
+.rb-search-results {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: #fff;
+  border: 1px solid #cfd5db;
+  border-top: none;
+  z-index: 100;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.rb-search-empty {
+  padding: 8px;
+  color: #666;
+  margin: 0;
+}
+
+.rb-app {
+  min-height: 100vh;
+}
+
+.rb-container {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 180px 1fr 220px;
+  gap: 10px;
+  padding: 10px 8px;
+  align-items: start;
+}
+
+.rb-col-left,
+.rb-col-right {
+  position: sticky;
+  top: 10px;
+}
+
+.rb-sidebar {
+  background-color: #fff;
+  border: 1px solid #cfd5db;
+  border-radius: 2px;
+  padding: 8px;
+}
+
+.rb-sidebar-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #e5e7ea;
+}
+
+.rb-sidebar-username {
+  font-weight: bold;
+}
+
+.rb-sidebar-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.rb-sidebar-links li {
+  padding: 5px 2px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.rb-sidebar-links li:last-child {
+  border-bottom: none;
+}
+
+.rb-sidebar-soon {
+  color: #999;
+}
+
+.rb-widget {
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e5e7ea;
+}
+
+.rb-widget-title {
+  font-size: 12px;
+  color: #2d4a76;
+  margin-bottom: 6px;
+}
+
+.rb-widget-empty {
+  color: #767676;
+  margin: 0;
+}
+
+.rb-widget-note {
+  color: #777;
+  font-style: italic;
+}
+
+.rb-suggested-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.rb-footer {
+  color: #999;
+  font-size: 11px;
+  text-align: center;
+  padding-top: 6px;
+}

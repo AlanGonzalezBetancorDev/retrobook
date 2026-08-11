@@ -1,0 +1,212 @@
+.rb-feed {
+  display: flex;
+  flex-direction: column;
+}
+
+.rb-feed-heading {
+  font-size: 12px;
+  font-weight: bold;
+  color: #2d4a76;
+  margin: 0 0 8px 4px;
+}
+
+.rb-create-post {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rb-create-post-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.rb-create-post-input {
+  flex: 1;
+  min-height: 50px;
+  resize: vertical;
+}
+
+.rb-create-post-preview {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rb-create-post-preview img {
+  max-width: 160px;
+  max-height: 160px;
+  border: 1px solid #cfd5db;
+  display: block;
+}
+
+.rb-create-post-footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.rb-attach-label {
+  font-size: 11px;
+  color: #3762a4;
+  cursor: pointer;
+}
+
+.rb-attach-input {
+  font-size: 11px;
+  margin-left: 4px;
+}
+
+.rb-char-counter {
+  margin-left: auto;
+  color: #767676;
+  font-size: 11px;
+}
+
+.rb-post-header {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.rb-post-author {
+  font-weight: bold;
+  margin: 0;
+}
+
+.rb-post-date {
+  color: #767676;
+  margin: 0;
+}
+
+.rb-post-content {
+  margin: 6px 0;
+  white-space: pre-wrap;
+}
+
+.rb-post-image {
+  max-width: 100%;
+  border: 1px solid #cfd5db;
+  margin: 6px 0;
+  display: block;
+}
+
+.rb-post-delete {
+  margin-left: auto;
+  align-self: flex-start;
+  background: none;
+  border: 1px solid #d99a9a;
+  color: #a8434a;
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.rb-post-delete:hover {
+  background-color: #fbe9e9;
+}
+
+.rb-post-actions {
+  display: flex;
+  gap: 10px;
+  border-top: 1px solid #e5e7ea;
+  padding-top: 4px;
+  margin-top: 4px;
+}
+
+.rb-like-btn,
+.rb-post-action-btn {
+  background: none;
+  border: 1px solid #cfd5db;
+  border-radius: 2px;
+  padding: 3px 8px;
+  font-size: 11px;
+  color: #444;
+  cursor: pointer;
+}
+
+.rb-like-btn:hover,
+.rb-post-action-btn:hover {
+  background-color: #f2f3f4;
+}
+
+.rb-like-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.rb-like-btn-active {
+  background-color: #e8edf7;
+  border-color: #4a6ea8;
+  color: #2d4a76;
+  font-weight: bold;
+}
+
+.rb-comments {
+  margin-top: 6px;
+}
+
+.rb-comments-empty {
+  color: #767676;
+  padding: 6px 2px;
+  margin: 0;
+}
+
+.rb-comment {
+  display: flex;
+  gap: 6px;
+  background-color: #eef1f7;
+  border-radius: 2px;
+  padding: 5px 6px;
+  margin-top: 4px;
+}
+
+.rb-comment-body {
+  flex: 1;
+}
+
+.rb-comment-text {
+  margin: 0;
+}
+
+.rb-comment-author {
+  font-weight: bold;
+  margin-right: 4px;
+}
+
+.rb-comment-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.rb-comment-date {
+  color: #767676;
+}
+
+.rb-comment-delete {
+  background: none;
+  border: none;
+  color: #a8434a;
+  font-size: 11px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.rb-comment-form {
+  margin-top: 6px;
+}
+
+.rb-comment-form-row {
+  display: flex;
+  gap: 6px;
+}
+
+.rb-comment-form-input {
+  flex: 1;
+}

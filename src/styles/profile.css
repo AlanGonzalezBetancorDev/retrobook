@@ -1,0 +1,68 @@
+.rb-profile-header {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.rb-profile-name {
+  font-size: 16px;
+  margin: 0;
+}
+
+.rb-profile-username {
+  color: #767676;
+  margin: 2px 0;
+}
+
+.rb-profile-bio {
+  margin: 4px 0 0 0;
+}
+
+.rb-profile-meta {
+  color: #767676;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+.rb-profile-edit-btn {
+  margin-left: auto;
+  align-self: flex-start;
+}
+
+.rb-profile-back {
+  text-align: center;
+  margin-top: 8px;
+}
+
+.rb-settings form {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 400px;
+}
+
+.rb-settings label {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.rb-edit-avatar-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.rb-field-hint {
+  color: #767676;
+  margin: 2px 0 4px 0;
+}
+
+.rb-form-success {
+  background-color: #e8f5e9;
+  border: 1px solid #a8d5aa;
+  color: #2e5c30;
+  padding: 6px 8px;
+  border-radius: 2px;
+  margin-bottom: 8px;
+}

@@ -1,0 +1,60 @@
+@media (max-width: 900px) {
+  .rb-container {
+    grid-template-columns: 160px 1fr;
+  }
+
+  .rb-col-right {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .rb-container {
+    grid-template-columns: 1fr;
+    padding: 8px;
+  }
+
+  .rb-col-left {
+    position: static;
+    order: 2;
+  }
+
+  .rb-col-main {
+    order: 1;
+  }
+
+  .rb-sidebar-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .rb-sidebar-links li {
+    border-bottom: none;
+    padding: 4px 6px;
+    background-color: #f2f3f4;
+    border-radius: 2px;
+  }
+
+  .rb-sidebar-user {
+    display: none;
+  }
+
+  .rb-navbar-inner {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 6px 8px;
+  }
+
+  .rb-search {
+    order: 3;
+    max-width: none;
+    width: 100%;
+  }
+
+  .rb-auth-page {
+    flex-direction: column;
+    text-align: center;
+    margin: 20px auto;
+  }
+}
